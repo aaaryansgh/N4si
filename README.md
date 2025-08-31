@@ -1,5 +1,4 @@
-# N4si
-Hello world, this is my profile.
+
 <h1 align="center">Hi 👋, I'm Aryan</h1>
 <h3 align="center">A passionate fullstack developer from India</h3>
 
